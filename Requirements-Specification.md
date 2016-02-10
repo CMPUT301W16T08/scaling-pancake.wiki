@@ -1,14 +1,14 @@
 <b>US 01.01.01 AddInstrument</b>
 <p>
 <i>Participating Actors:</i> Owner<br>
-<i>Goal:<i> Owner adds an instrument to their instruments<br>
-<i>Trigger:<i> Owner chooses the "add" option<br>
-<i>Precondition:<i> Owner has instrument, knows instrument name and description<br>
-<i>Postcondition:<i> Instrument is added to owner's instruments and displayed along with their other instruments<br>
+<i>Goal:</i> Owner adds an instrument to their instruments<br>
+<i>Trigger:</i> Owner chooses the "add" option<br>
+<i>Precondition:</i> Owner has instrument, knows instrument name and description<br>
+<i>Postcondition:</i> Instrument is added to owner's instruments and displayed along with their other instruments<br>
 </p>
 
 
-<i>Basic Flow:<i>
+<i>Basic Flow:</i>
 <ol>
 <li>System displays text fields with labels "instrument type" and "description"
 <li>User enters in the instrument type and a description
@@ -17,9 +17,10 @@
 <li>System displays updated list of instruments for the user
 </ol>
 
-<i>Essential Use Case:<i>
-AddInstrument
-User intentions   				 System Responsibility<br>
+<i>Essential Use Case:</i>
+AddInstrument<br>
+User intentions<br>
+System Responsibility<br>
 Select "add" option<br>   			 
 Request instrument name and description<br>
 Enter in information<br>
