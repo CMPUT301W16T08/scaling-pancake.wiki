@@ -1,4 +1,4 @@
-1. Use Case Name: AddInstrument
+*US 01.01.01 Use Case Name: AddInstrument*
 Participating Actors: Owner
 Goal: Owner adds an instrument to their instruments
 Trigger: Owner chooses the "add" option
