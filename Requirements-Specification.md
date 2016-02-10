@@ -74,34 +74,42 @@ Display instrument information to the screen<br>
 ViewInstruments<br></p>
 
 -----------------------------------------------------------------------------------------------------------------------
-4. Use Case Name: EditInstrument
-Goal: Edit an instrument
-Trigger: User selects an instrument from the list of instruments
-Precondition: User has a list of instruments already amd wants to change the information associated with it.
-Postcondition: Instrument is edited and the new information is displayed
+<p>
+<b>US 01.04.01 EditInstrument</b><br>
+<i>Goal:</i> Edit an instrument<br>
+<i>Trigger:</i> User selects an instrument from the list of instruments<br>
+<i>Precondition:</i> User has a list of instruments already amd wants to change the information associated with it.<br>
+<i>Postcondition:</i> Instrument is edited and the new information is displayed<br>
+</p>
 
-Basic Flow:
-    User selects a specific instrument
-    System displays the instrument information
-    User selects the part they want to edit
-    User types in the new information
-    User selects save
-    System saves the information
-    System displays the updated information about the instrument
+<p><i>Basic Flow:</i><br>
+User selects a specific instrument<br>
+System displays the instrument information<br>
+User selects the part they want to edit<br>
+User types in the new information<br>
+User selects save<br>
+System saves the information<br>
+System displays the updated information about the instrument<br>
+</p>
 
-Essential Use Case:
-EditInstrument
-User intentions   			 System Responsibility
-User selects a specific instrument
-   						 System displays the instrument information
-User selects the part they want to edit
-User types in the new information
-User selects save
-   						 System saves the information
-   						 System displays the updated information about the instrument
+<p>
+<i>Essential Use Case:</i><br>
+EditInstrument<br>
+User intentions<br>
+System Responsibility<br>
+User selects a specific instrument<br>
+System displays the instrument information<br>
+User selects the part they want to edit<br>
+User types in the new information<br>
+User selects save<br>
+System saves the information<br>
+System displays the updated information about the instrument<br>
+</p>
 
-Exceptions
-Extends: ViewInstruments
+<p><i>Exceptions:</i></p>
+<p><i>Extends:</i><br>
+ViewInstruments
+</p>
 
 --------------------------------------------------------------------------------------------------------------------------------
 Use Case Name:		DeleteInstrument
