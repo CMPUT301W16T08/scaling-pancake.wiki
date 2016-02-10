@@ -1,6 +1,6 @@
 <b>US 01.01.01 AddInstrument</b>
 <p>
-*Participating Actors:* 
+<i>Participating Actors:</i>
 Owner<br>
 *Goal:* 
 Owner adds an instrument to their instruments<br>
