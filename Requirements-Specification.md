@@ -28,7 +28,7 @@ Select "save"<br>
 Save the instrument<br>
 Present the updated list of owner's instruments to the owner<br>
 
-Exceptions:<br>
+<p>Exceptions:</p>
 ----------------------------------------------------------------------------------------------------------------
 <b>US 01.02.01 ViewInstruments</b>
 <p>
