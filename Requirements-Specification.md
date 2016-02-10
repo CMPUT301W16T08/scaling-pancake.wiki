@@ -1,25 +1,27 @@
 <b>US 01.01.01 Use Case Name: AddInstrument</b>
 <p>
-Participating Actors: Owner<br>
-Goal: Owner adds an instrument to their instruments<br>
-Trigger: Owner chooses the "add" option<br>
-Precondition: Owner has instrument, knows instrument name and description<br>
-Postcondition: Instrument is added to owner's instruments and displayed along with their other instruments<br>
+*Participating Actors:* Owner<br>
+*Goal:* Owner adds an instrument to their instruments<br>
+*Trigger:* Owner chooses the "add" option<br>
+*Precondition:* Owner has instrument, knows instrument name and description<br>
+*Postcondition:* Instrument is added to owner's instruments and displayed along with their other instruments<br>
 </p>
 
 
 *Basic Flow:*
-    System displays text fields with labels "instrument type" and "description"
-    User enters in the instrument type and a description
-    User presses the save button
-    System saves the instrument
-    System displays updated list of instruments for the user
+<ol>
+<li>System displays text fields with labels "instrument type" and "description"
+<li>User enters in the instrument type and a description
+<li>User presses the save button
+<li>System saves the instrument
+<li>System displays updated list of instruments for the user
+</ol>
 
-Essential Use Case:
-AddInstrument
-User intentions   				 System Responsibility
-Select "add" option   			 
-   						Request instrument name and description
+*Essential Use Case:*
+*AddInstrument*
+*User intentions   *				 *System Responsibility*
+*Select "add" option*   			 
+   						*Request instrument name and description*
 Enter in information
 Select "save"
    						Save the instrument
