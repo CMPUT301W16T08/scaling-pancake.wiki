@@ -245,62 +245,36 @@ Test view intent and visibility of fields
 
 
 -----------------------------------------------------------------------------------------------------------------------
+<p>
+<b>US 04.01.01 SearchForInstrument</b><br>
+<i>Participating Actors:</i> Borrower<br>
+<i>Goal:</i> Borrower can search for instruments unborrowed with a set of keywords<br>
+<i>Trigger:</i> Borrower clicks on the search button<br>
+<i>Precondition:</i> Borrower knows the keywords he wants to search for<br>
+<i>Postcondition:</i> On success, a list of matched unborrowed instruments with their description, owner’s username, and status is shown<br>
+</p>
 
+<p><i>Basic Flow:</i></p>
+<ol>
+<li>System prompts to borrower to enter keywords
+<li>Borrower enters and submits a set of keywords, separate by comma
+<li>System lists unborrowed instruments whose description contains all the keywords with their description and owner’s contact information
+</ol>
 
+<p><i>Exception:</i><br>
+If there are no mathing instruments<br>
+System prompts borrower that there is no matching<br>
+Borrowed clicks on OK button<br>
+System returns to step 1
+</p>
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
- ----------------------------------------------------------------------------------------------------------------------------
-9. Use Case Name:
-SearchForInstrument
-Participating Actors:
-Borrower
-Goal:
-        	Borrower can search for instruments unborrowed with a set of keywords
-Trigger:
-        	Borrower clicks on the search button
-Precondition:
-Borrower knows the keywords he wants to search for
-Postcondition:
-        	On success, a list of matched unborrowed instruments with their description, owner’s username, and status is shown
-Basic Flow:
-1.     System prompts to borrower to enter keywords
-2.     Borrower enters and submits a set of keywords, separate by comma
-3.     System lists unborrowed instruments whose description contains all the keywords with their description and owner’s contact information
-Exception:
-3.  If there are no mathing instruments
-3.1 System prompts borrower that there is no matching
-3.2 Borrowed clicks on OK button
-3.3 System returns to step 1
-Test:
-1.     Test if the system returns the right list
-2.     Test if there is no matching system return false
+<p><i>Test:</i><br>
+Test if the system returns the right list<br>
+Test if there is no matching system return false
+</p>
  
+<p><b>***link to test code here and remove this line***</b></p>
+<p><i>
   	//test if get right list
   	public SeachForInstrumentsTest(){
               	// SearchForInstruments should return an ArrayList of instruments
@@ -327,7 +301,7 @@ totalList.add(ins5);
               	result = SearchForInstruments(totalList,”piano”);
               	assertEquals(result.size(),0);
   	}
- 
+ </i></p>
  ----------------------------------------------------------------------------------------------------------------------------
 10. Use Case Name:
 BidOnInstrument
