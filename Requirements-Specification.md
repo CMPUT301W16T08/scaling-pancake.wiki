@@ -1,0 +1,441 @@
+1. Use Case Name: AddInstrument
+Participating Actors: Owner
+Goal: Owner adds an instrument to their instruments
+Trigger: Owner chooses the "add" option
+Precondition: Owner has instrument, knows instrument name and description
+Postcondition: Instrument is added to owner's instruments and displayed
+along with their other instruments
+
+Basic Flow:
+    System displays text fields with labels "instrument type" and "description"
+    User enters in the instrument type and a description
+    User presses the save button
+    System saves the instrument
+    System displays updated list of instruments for the user
+
+Essential Use Case:
+AddInstrument
+User intentions   				 System Responsibility
+Select "add" option   			 
+   						Request instrument name and description
+Enter in information
+Select "save"
+   						Save the instrument
+   						Present the updated list of owner's instruments
+   							 to the owner
+
+Exceptions:
+
+-----------------------------------------------------------------------------------------------------------------------------
+2. Use Case Name: ViewInstruments
+Participating Actors: Owner
+Goal: Owner views a list of their instruments
+Trigger: Owner chooses the "My instruments" tab
+Precondition: Owner has some instruments already
+Postcondition: Owner can see their instruments
+
+Basic Flow:
+    System displays the owner's instruments
+
+Essential Use Case:
+ViewInstruments
+User intentions   				 System Responsibility
+   							 System displays the owner's instruments
+Exceptions:
+
+
+-------------------------------------------------------------------------------------------------------------------
+3. Use Case Name: ViewInstrument
+Participating Actors: Owner
+Goal: Owner views instrument and its associated information
+Trigger: Owner chooses a specific instrument from a list of their instruments
+Precondition: User is viewing their instruments
+Postcondition: Owner is viewing a specific instrument
+
+Basic Flow:
+    User selects a specific instrument
+    System presents information about that instrument on a new screen
+
+Essential Use Case:
+ViewInstrument
+User intentions   				 System Responsibility
+Select a specific intrument   			 
+   							 Display instrument information to the screen
+Exceptions:
+Extends: ViewInstruments
+-----------------------------------------------------------------------------------------------------------------------
+4. Use Case Name: EditInstrument
+Goal: Edit an instrument
+Trigger: User selects an instrument from the list of instruments
+Precondition: User has a list of instruments already amd wants to change the information associated with it.
+Postcondition: Instrument is edited and the new information is displayed
+
+Basic Flow:
+    User selects a specific instrument
+    System displays the instrument information
+    User selects the part they want to edit
+    User types in the new information
+    User selects save
+    System saves the information
+    System displays the updated information about the instrument
+
+Essential Use Case:
+EditInstrument
+User intentions   			 System Responsibility
+User selects a specific instrument
+   						 System displays the instrument information
+User selects the part they want to edit
+User types in the new information
+User selects save
+   						 System saves the information
+   						 System displays the updated information about the instrument
+
+Exceptions
+Extends: ViewInstruments
+
+--------------------------------------------------------------------------------------------------------------------------------
+Use Case Name:		DeleteInstrument
+Participating Actors:		User
+Goal:				Remove instrument from instrument list
+Trigger:			Delete button selected
+Precondition:			Instrument exists in list
+Postcondition:			Instrument is no longer in list
+
+Basic Flow:
+1. User selects the remove button in one of the views where the instruments are displayed
+2. An 'are you sure you want to delete this instrument' message is dislayed with yes/no options
+
+Exceptions:
+1. The instrument was not removed properly. Should not occur outside of model tests.
+
+Test Description:
+1. Attempt to delete an instrument from the list of instruments.
+	-Verify that the instrument is no longer present in the list
+2. Attempt to delete an instrument that does not exist.
+	-An exception should occur
+
+-----------------------------------------------------------------------------------------------------------------------
+
+Use Case Name:		CreateUserProfile
+Participating Actors:		User
+Goal:				User creates a profile
+Trigger:			New profile button selected
+Precondition:			User does not exist in database already
+Postcondition:			User has been added to list of users
+
+Basic Flow:
+1. User taps create profile button.
+2. A screen containing input fields for username and contact info appears.
+3. After entering this data, the user selects save.
+
+Exceptions:
+1. The user exists already (username taken)
+	-display an error message and wait for new input
+2. Save is clicked when the required fields are empty
+	-prompt for input
+
+Test Descriptions:
+1. Attempt to create a new user with an existing username.
+	-Confirm that user was not added.
+2. Attempt to create a new user with a username that is not taken.
+	-Confirm that new user has been added.
+
+-----------------------------------------------------------------------------------------------------------------------
+
+Use Case Name:		EditUserProfile
+Participating Actors:		User
+Goal:				Modify existing user data
+Trigger:			Edit profile button is selected
+Precondition:			Profile must exist already
+Postcondition:			Profile is updated in database
+
+Basic Flow:
+1. A user taps the edit profile button
+2. Transition to a screen displaying the existing user data in editable fields
+3. The save or cancel button is selected
+
+Exceptions:
+1. The new username is one that is taken already
+	-display an error message and wait for new input
+2. The fields have been emptied and save is selected
+	-prompt for input
+
+Test Descriptions:
+1. Attempt to modify an existing user and save.
+	-Confirm that user has been modified in user list
+2. Attempt to modify an existing user and cancel.
+	-Verify that user has no been modified in user list
+
+-----------------------------------------------------------------------------------------------------------------------
+
+Use Case Name:		ViewUserProfile
+Participating Actors:		User
+Goal:				Display existing user data on screen
+Trigger:			View profile button selected
+Precondition:			Profile must exist
+Postcondition:			Profile view is displayed on screen
+
+Basic Flow:
+1. User taps on view profile button
+2. Transition to a view of the users data fields
+
+Exceptions:
+	-Only exceptions are low-level (view visibility, button functionality, etc.)
+
+Test Descriptions:
+1. Test view intent and visibility of fields
+
+
+-----------------------------------------------------------------------------------------------------------------------
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ ----------------------------------------------------------------------------------------------------------------------------
+9. Use Case Name:
+SearchForInstrument
+Participating Actors:
+Borrower
+Goal:
+        	Borrower can search for instruments unborrowed with a set of keywords
+Trigger:
+        	Borrower clicks on the search button
+Precondition:
+Borrower knows the keywords he wants to search for
+Postcondition:
+        	On success, a list of matched unborrowed instruments with their description, owner’s username, and status is shown
+Basic Flow:
+1.     System prompts to borrower to enter keywords
+2.     Borrower enters and submits a set of keywords, separate by comma
+3.     System lists unborrowed instruments whose description contains all the keywords with their description and owner’s contact information
+Exception:
+3.  If there are no mathing instruments
+3.1 System prompts borrower that there is no matching
+3.2 Borrowed clicks on OK button
+3.3 System returns to step 1
+Test:
+1.     Test if the system returns the right list
+2.     Test if there is no matching system return false
+ 
+  	//test if get right list
+  	public SeachForInstrumentsTest(){
+              	// SearchForInstruments should return an ArrayList of instruments
+              	ArrayList<instrument> totalList;
+              	ArrayList<instrument> result;
+              	Instrument ins1 = new Instrument(“owner1”,“guitar,red,1999”);
+              	Instrument ins2 = new Instrument(“owner2”, “guitar,red,2000”);
+              	Instrument ins3 = new Instrument(“owner3”, “guitar,blue,2001”);
+Instrument ins4 = new Instrument(“owner4”, “guitar,red,2002”);
+Instrument ins5 = new Instrument(“owner5”, “guitar,yellow,2003”);
+              	
+              	totalList.add(ins1);
+totalList.add(ins2);
+totalList.add(ins3);
+totalList.add(ins4);
+totalList.add(ins5);
+              	
+              	result = SearchForInstruments(totalList,”guitar, red”);
+              	assertEquals(result.size(),3);
+              	assertTrue(result.contains(ins1));
+              	assertTrue(result.contains(ins2));
+              	assertTrue(result.contains(ins4));
+ 
+              	result = SearchForInstruments(totalList,”piano”);
+              	assertEquals(result.size(),0);
+  	}
+ 
+ ----------------------------------------------------------------------------------------------------------------------------
+10. Use Case Name:
+BidOnInstrument
+Participating Actors:
+Borrower
+Goal:
+Borrower can bid on an instrument after searching
+Tigger:
+        	Borrower clicks on the bid button
+Precondition:
+        	Borrower has selected one instrument that is in the returning list of SearchForInstruments
+Postcondition:
+        	On success, the bid list of the instrument has the new bid in it and the instruments appears in the borrower’s current bids as borrower list
+Basic Flow:
+1. System prompts to ask borrower to input the monetary rate he wants to set (in dollars per hour)
+2. Borrower submits the monetary rate
+3. Borrower clicks on confirm button
+Exception:
+3.  If the instrument status changes to borrowed before confirm,
+1.1  system prompts to borrower that the instrument is not available
+1.2  Borrower clicks on OK button
+1.3  System returns to the result of SearchForInstruments page
+Test:
+1.     Test for successfully bid
+2.     The status changed before bid
+ 
+public BidOnInstrumentTest(){
+  	// BidOnInstrument should return true if the bid is successful
+ 
+  	Instrument ins1 = new Instrument(“owner1”, “guitar,1”);
+  	Instrument ins2 = new Instrument(“owner2”, “guitar,2”);
+Instrument ins3 = new Instrument(“owner3”, “guitar,3”);
+ 
+  	ins1.setStatus(“available”);
+  	ins2.setStatus(“bidded”);
+  	ins3.setStatus(“borrowed”);
+  	assertTrue(BidOnInstrument(“borrower1”,ins1, 10.5));
+  	assertTrue(BidOnInstrument(“borrower1”,ins2,11));
+  	assertFalse(BidOnInstrument(“borrower1”,ins3,11.5));
+}
+ 
+ 
+ 
+ ----------------------------------------------------------------------------------------------------------------------------
+ 
+ 
+11. Use Case Name:
+ViewCurrentBidsAsBorrower
+Participating Actors:
+Borrower
+Goal:
+        	Borrower views the list of instruments he has bided on that are still pending with their description, owner username and my bid
+Tigger:
+        	Borrower choose view my bids as borrower option
+Precondition:
+        	Borrower has logged in
+Postcondition:
+        	On success, a list of instruments bided by borrower will be shown.
+Basic Flow:
+1.     Borrower click view current bid as borrower option
+2.     System shows a list of bided instruments with their description, owner’s username and my bid. 
+Exception:
+        	2.  If borrower has not bided on any instrument
+        	2.1 System display empty list view
+ 
+Test:
+1.     Test for no bids for borrower
+2.     Test to see if returns right list
+public ViewCurrentBidsAsBorrower(){
+ 	// ViewCurrentBidsAsBorrower should return an ArrayList of Instruments
+ 
+        	ArrayList<Instrument> result;
+  	Instrument ins1 = new Instrument(“owner1”, “guitar,1”);
+  	Instrument ins2 = new Instrument(“owner2”, “guitar,2”);
+  	ins1.setStatus(“bidded”);
+  	ins2.setStatus(“bidded”);
+ 
+  	result = ViewCurrentBidsAsBorrower(“borrower1”);
+  	assertEquals(result.size(),0);
+ 
+  	BidOnInstrument(“borrower1”,ins1,10);
+  	BidOnInstrument(“borrower2”,ins2,10.5);
+        	result = ViewCurrentBidsAsBorrower(“borrower1”);
+        	assertEquals(result.size(),2);
+        	assertTrue(result.contains(ins1));
+        	assertTrue(result.contains(ins2));
+}
+ 
+ ----------------------------------------------------------------------------------------------------------------------------
+12. Use Case Name:
+ViewCurrentBidsAsOwner
+Participating Actors:
+Owner
+Goal:
+        	Owner views the list of his instruments that has been bided on
+Tigger:
+        	Owner choose view current bids as owner option
+Precondition:
+        	Owner has logged in
+Postcondition:
+        	On success, a list of owner’s instruments that has bids will be displayed
+Basic Flow:
+1.     Owner click view current bid as owner option
+2.     System shows a list of owner’s instruments that has been bided on, with instruments’ description each bid has borrower’s username and monetary rate
+Exception:
+        	2. If owner has no instruments that are bided
+           	2.1 System display empty list view
+ 
+Test:
+1.     Test for no bids for owner
+2.     Test to see if returns right list
+public ViewCurrentBidsAsOwner(){
+        	// ViewCurrentBidsAsOwner should return an ArrayList of Instruments
+ 
+        	ArrayList<Instrument> result;
+  	Instrument ins1 = new Instrument(“owner1”, “guitar,1”);
+  	Instrument ins2 = new Instrument(“owner1”, “guitar,2”);
+ 
+ 
+result = ViewCurrentBidsAsOwner(“owner1”);
+  	assertEquals(result.size(),0);
+ 
+  	ins1.setStatus(“bidded”);
+  	ins2.setStatus(“bidded”);
+ 
+  	result = ViewCurrentBidsAsOwner(“owner1”);
+        	assertEquals(result.size(),2);
+        	assertTrue(result.contains(ins1));
+        	assertTrue(result.contains(ins2));
+}
+----------------------------------------------------------------------------------------------------------------------------
+
+Use Case Name: ViewBidsOnInstrument
+Participating Actors: Owner
+Goal: Owner views the current bids on a instrument
+Trigger: Owner chooses the View Bids option on an instrument in his inventory.
+Preconditions: Owner is logged in.
+Postconditions: On success, the current bids on the instrument are displayed.
+Basic Flow: 1. System displays the current bids.
+Exceptions: 1. There are no current bids.
+1.1 System displays No Current Bids message to owner.
+
+Use Case Name: AcceptBidOnInstrument
+Participating Actors: Owner
+Goal: Owner accepts a bid on an instrument
+Trigger: Owner chooses the Accept Bid option on a bid.
+Preconditions: Owner is logged in.
+Postconditions: On success, the owner accepts a bid, the status of the instrument is set to   borrowed and all other bids on the instrument are declined.
+Basic Flow: 1. System prompts the owner for confirmation.
+2. Owner confirms.
+3. System provides borrower with Bid Accepted! message.
+4. System displays Success! message to owner.
+Exceptions:  2. If owner does not confirm.
+ 2.1. The use case ends.
+
+Use Case Name: DeclineBidOnInstrument
+Participating Actors: Owner
+Goal: Owner declines a bid on an instrument
+Trigger: Owner chooses the Decline Bid option on a bid.
+Preconditions: Owner is logged in.
+Postconditions: On success, the bid is declined.
+Basic Flow: 1. System prompts the owner for confirmation.
+2. Owner confirms.
+3. System provides borrower with Bid Declined! message.
+4. System displays Success! message to owner.
+Exceptions: 2. If owner does not confirm.
+2.1. The use case ends.
+
+
