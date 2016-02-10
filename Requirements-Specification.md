@@ -160,75 +160,88 @@ Attempt to delete an instrument that does not exist.<br>
 </p>
 
 -----------------------------------------------------------------------------------------------------------------------
+<p><b>US 03.01.01 CreateUserProfile</b><br>
+<i>Participating Actors:</i> User<br>
+<i>Goal:</i> User creates a profile<br>
+<i>Trigger:</i> New profile button selected<br>
+<i>Precondition:</i> User does not exist in database already<br>
+<i>Postcondition:</i> User has been added to list of users
+</p>
 
-Use Case Name:		CreateUserProfile
-Participating Actors:		User
-Goal:				User creates a profile
-Trigger:			New profile button selected
-Precondition:			User does not exist in database already
-Postcondition:			User has been added to list of users
+<p><i>Basic Flow:</i></p>
+<ol>
+<li>User taps create profile button.
+<li>A screen containing input fields for username and contact info appears.
+<li>After entering this data, the user selects save.
+</ol>
 
-Basic Flow:
-1. User taps create profile button.
-2. A screen containing input fields for username and contact info appears.
-3. After entering this data, the user selects save.
+<p><i>Exceptions:</i>
+The user exists already (username taken)<br>
+-display an error message and wait for new input<br>
+Save is clicked when the required fields are empty<br>
+-prompt for input
+</p>
 
-Exceptions:
-1. The user exists already (username taken)
-	-display an error message and wait for new input
-2. Save is clicked when the required fields are empty
-	-prompt for input
-
-Test Descriptions:
-1. Attempt to create a new user with an existing username.
-	-Confirm that user was not added.
-2. Attempt to create a new user with a username that is not taken.
-	-Confirm that new user has been added.
-
------------------------------------------------------------------------------------------------------------------------
-
-Use Case Name:		EditUserProfile
-Participating Actors:		User
-Goal:				Modify existing user data
-Trigger:			Edit profile button is selected
-Precondition:			Profile must exist already
-Postcondition:			Profile is updated in database
-
-Basic Flow:
-1. A user taps the edit profile button
-2. Transition to a screen displaying the existing user data in editable fields
-3. The save or cancel button is selected
-
-Exceptions:
-1. The new username is one that is taken already
-	-display an error message and wait for new input
-2. The fields have been emptied and save is selected
-	-prompt for input
-
-Test Descriptions:
-1. Attempt to modify an existing user and save.
-	-Confirm that user has been modified in user list
-2. Attempt to modify an existing user and cancel.
-	-Verify that user has no been modified in user list
+<p><i>Test Descriptions:</i>
+Attempt to create a new user with an existing username.<br>
+-Confirm that user was not added.<br>
+Attempt to create a new user with a username that is not taken.<br>
+-Confirm that new user has been added.
+</p>
 
 -----------------------------------------------------------------------------------------------------------------------
+<p><b>US 03.02.01 EditUserProfile</b><br>
+<i>Participating Actors:</i> User<br>
+<i>Goal:</i> Modify existing user data<br>
+<i>Trigger:</i> Edit profile button is selected<br>
+<i>Precondition:</i> Profile must exist already<br>
+<i>Postcondition:</i> Profile is updated in database
+</p>
 
-Use Case Name:		ViewUserProfile
-Participating Actors:		User
-Goal:				Display existing user data on screen
-Trigger:			View profile button selected
-Precondition:			Profile must exist
-Postcondition:			Profile view is displayed on screen
+<p><i>Basic Flow:</i></p>
+<ol>
+<li>A user taps the edit profile button
+<li>Transition to a screen displaying the existing user data in editable fields
+<li>The save or cancel button is selected
+</ol>
 
-Basic Flow:
-1. User taps on view profile button
-2. Transition to a view of the users data fields
+<p><i>Exceptions:</i>
+The new username is one that is taken already<br>
+-display an error message and wait for new input<br>
+The fields have been emptied and save is selected<br>
+-prompt for input
+</p>
 
-Exceptions:
-	-Only exceptions are low-level (view visibility, button functionality, etc.)
+<p><i>Test Descriptions:</i>
+Attempt to modify an existing user and save.<br>
+-Confirm that user has been modified in user list<br>
+Attempt to modify an existing user and cancel.<br>
+-Verify that user has no been modified in user list
+</p>
 
-Test Descriptions:
-1. Test view intent and visibility of fields
+-----------------------------------------------------------------------------------------------------------------------
+<p><b>US 03.03.01 ViewUserProfile</b><br>
+<i>Participating Actors:</i> User<br>
+<i>Goal:</i> Display existing user data on screen<br>
+<i>Trigger:</i> View profile button selected<br>
+<i>Precondition:</i> Profile must exist<br>
+<i>Postcondition:</i> Profile view is displayed on screen
+</p>
+
+<p><i>Basic Flow:</i></p>
+<ol>
+<li>User taps on view profile button
+<li>Transition to a view of the users data fields
+</ol>
+
+<p>
+<i>Exceptions:</i>
+-Only exceptions are low-level (view visibility, button functionality, etc.)
+</p>
+
+<p><i>Test Descriptions:</i>
+Test view intent and visibility of fields
+</p>
 
 
 -----------------------------------------------------------------------------------------------------------------------
