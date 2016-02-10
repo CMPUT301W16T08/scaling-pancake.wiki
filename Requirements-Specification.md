@@ -64,9 +64,9 @@ System presents information about that instrument on a new screen<br>
 
 <i>Essential Use Case:</i>
 ViewInstrument<br>
-User intentions<br>   				 
+User intentions<br>
 System Responsibility<br>
-Select a specific intrument<br>		    							 
+Select a specific intrument<br>
 Display instrument information to the screen<br>
 
 <p><i>Exceptions:</i></p>
