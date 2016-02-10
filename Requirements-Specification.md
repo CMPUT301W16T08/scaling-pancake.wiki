@@ -1,4 +1,4 @@
-<b>US 01.01.01 Use Case Name: AddInstrument</b>
+<b>US 01.01.01 AddInstrument</b>
 <p>
 *Participating Actors:* Owner<br>
 *Goal:* Owner adds an instrument to their instruments<br>
@@ -24,18 +24,20 @@ Select "add" option<br>
 Request instrument name and description<br>
 Enter in information<br>
 Select "save"<br>
-   						Save the instrument<br>
-   						Present the updated list of owner's instruments to the owner<br>
+Save the instrument<br>
+Present the updated list of owner's instruments to the owner<br>
 
 Exceptions:<br>
 
------------------------------------------------------------------------------------------------------------------------------
-2. Use Case Name: ViewInstruments
-Participating Actors: Owner
-Goal: Owner views a list of their instruments
-Trigger: Owner chooses the "My instruments" tab
-Precondition: Owner has some instruments already
-Postcondition: Owner can see their instruments
+----------------------------------------------------------------------------------------------------------------
+<b>US 01.02.01 ViewInstruments</b>
+<p>
+*Participating Actors:* Owner
+*Goal:* Owner views a list of their instruments
+*Trigger:* Owner chooses the "My instruments" tab
+*Precondition:* Owner has some instruments already
+*Postcondition:* Owner can see their instruments
+</p>
 
 Basic Flow:
     System displays the owner's instruments
@@ -440,5 +442,4 @@ Basic Flow: 1. System prompts the owner for confirmation.
 4. System displays Success! message to owner.
 Exceptions: 2. If owner does not confirm.
 2.1. The use case ends.
-
 
