@@ -1,4 +1,4 @@
-<p><b>US 01.01.01 AddInstrument</b>
+<p><b>US 01.01.01 AddInstrument</b><br>
 <i>Participating Actors:</i> Owner<br>
 <i>Goal:</i> Owner adds an instrument to their instruments<br>
 <i>Trigger:</i> Owner chooses the "add" option<br>
@@ -43,9 +43,11 @@ Present the updated list of owner's instruments to the owner<br>
 </p>
 
 <p>
-<i>Basic Flow:</i><br>
-System displays the owner's instruments<br>
+<i>Basic Flow:</i>
 </p>
+<ol>
+<li>System displays the owner's instruments
+</ol>
 
 <p>
 <i>Essential Use Case:</i><br>
@@ -70,9 +72,12 @@ System displays the owner's instruments<br>
 
 <p>
 <i>Basic Flow:</i><br>
-User selects a specific instrument<br>
-System presents information about that instrument on a new screen<br>
 </p>
+<ol>
+<li>User selects a specific instrument
+<li>System presents information about that instrument on a new screen
+</ol>
+
 
 <p>
 <i>Essential Use Case:</i><br>
@@ -96,15 +101,17 @@ ViewInstruments<br></p>
 <i>Postcondition:</i> Instrument is edited and the new information is displayed<br>
 </p>
 
-<p><i>Basic Flow:</i><br>
-User selects a specific instrument<br>
-System displays the instrument information<br>
-User selects the part they want to edit<br>
-User types in the new information<br>
-User selects save<br>
-System saves the information<br>
-System displays the updated information about the instrument<br>
-</p>
+<p><i>Basic Flow:</i><br></p>
+<ol>
+<li>User selects a specific instrument
+<li>System displays the instrument information
+<li>User selects the part they want to edit
+<li>User types in the new information
+<li>User selects save
+<li>System saves the information
+<li>System displays the updated information about the instrument
+</ol>
+
 
 <p>
 <i>Essential Use Case:</i><br>
@@ -126,25 +133,31 @@ ViewInstruments
 </p>
 
 --------------------------------------------------------------------------------------------------------------------------------
-Use Case Name:		DeleteInstrument
-Participating Actors:		User
-Goal:				Remove instrument from instrument list
-Trigger:			Delete button selected
-Precondition:			Instrument exists in list
-Postcondition:			Instrument is no longer in list
+<p>
+<b>US 01.05.01 DeleteInstrument</b><br>
+<i>Participating Actors:</i> User<br>
+<i>Goal:</i> Remove instrument from instrument list<br>
+<i>Trigger:</i> Delete button selected<br>
+<i>Precondition:</i> Instrument exists in list<br>
+<i>Postcondition:</i> Instrument is no longer in list<br>
+</p>
 
-Basic Flow:
-1. User selects the remove button in one of the views where the instruments are displayed
-2. An 'are you sure you want to delete this instrument' message is dislayed with yes/no options
+<p><i>Basic Flow:</i></p>
+<ol>
+<li>User selects the remove button in one of the views where the instruments are displayed
+<li>An 'are you sure you want to delete this instrument' message is dislayed with yes/no options
+</ol>
 
-Exceptions:
-1. The instrument was not removed properly. Should not occur outside of model tests.
+<p><i>Exceptions:</i><br>
+The instrument was not removed properly. Should not occur outside of model tests.<br>
+</p>
 
-Test Description:
-1. Attempt to delete an instrument from the list of instruments.
-	-Verify that the instrument is no longer present in the list
-2. Attempt to delete an instrument that does not exist.
-	-An exception should occur
+<p><i>Test Descriptions:</i><br>
+Attempt to delete an instrument from the list of instruments.<br>
+-Verify that the instrument is no longer present in the list<br>
+Attempt to delete an instrument that does not exist.<br>
+-An exception should occur
+</p>
 
 -----------------------------------------------------------------------------------------------------------------------
 
