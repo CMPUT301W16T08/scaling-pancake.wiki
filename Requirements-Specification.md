@@ -70,8 +70,9 @@ Select a specific intrument<br>
 Display instrument information to the screen<br>
 
 <p><i>Exceptions:</i></p>
-<p><i>Extends:</i></p>
-ViewInstruments<br>
+<p><i>Extends:</i><br>
+ViewInstruments<br></p>
+
 -----------------------------------------------------------------------------------------------------------------------
 4. Use Case Name: EditInstrument
 Goal: Edit an instrument
