@@ -28,7 +28,7 @@ Select "save"<br>
 Save the instrument<br>
 Present the updated list of owner's instruments to the owner<br>
 
-<p>Exceptions:</p>
+<p><i>Exceptions:</i></p>
 ----------------------------------------------------------------------------------------------------------------
 <b>US 01.02.01 ViewInstruments</b>
 <p>
@@ -47,28 +47,31 @@ ViewInstruments<br>
 User intentions<br>   				 
 System Responsibility<br>   							 
 System displays the owner's instruments<br>
-<p>Exceptions:</P>
+<p><i>Exceptions:</i></P>
 
 
 -------------------------------------------------------------------------------------------------------------------
-3. Use Case Name: ViewInstrument
-Participating Actors: Owner
-Goal: Owner views instrument and its associated information
-Trigger: Owner chooses a specific instrument from a list of their instruments
-Precondition: User is viewing their instruments
-Postcondition: Owner is viewing a specific instrument
+<b>US 01.03.01 ViewInstrument</b>
+<i>Participating Actors:</i> Owner<br>
+<i>Goal:</i> Owner views instrument and its associated information<br>
+<i>Trigger:</i> Owner chooses a specific instrument from a list of their instruments<br>
+<i>Precondition:</i> User is viewing their instruments<br>
+<i>Postcondition:</i> Owner is viewing a specific instrument<br>
 
-Basic Flow:
-    User selects a specific instrument
-    System presents information about that instrument on a new screen
+<i>Basic Flow:</i><br>
+User selects a specific instrument<br>
+System presents information about that instrument on a new screen<br>
 
-Essential Use Case:
-ViewInstrument
-User intentions   				 System Responsibility
-Select a specific intrument   			 
-   							 Display instrument information to the screen
-Exceptions:
-Extends: ViewInstruments
+<i>Essential Use Case:</i>
+ViewInstrument<br>
+User intentions<br>   				 
+System Responsibility<br>
+Select a specific intrument<br>		    							 
+Display instrument information to the screen<br>
+
+<p><i>Exceptions:</i></p>
+<p><i>Extends:</i></p>
+ViewInstruments<br>
 -----------------------------------------------------------------------------------------------------------------------
 4. Use Case Name: EditInstrument
 Goal: Edit an instrument
