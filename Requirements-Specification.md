@@ -18,17 +18,16 @@
 </ol>
 
 *Essential Use Case:*
-*AddInstrument*
-*User intentions   *				 *System Responsibility*
-*Select "add" option*   			 
-   						*Request instrument name and description*
-Enter in information
-Select "save"
-   						Save the instrument
-   						Present the updated list of owner's instruments
-   							 to the owner
+AddInstrument
+User intentions   				 System Responsibility<br>
+Select "add" option<br>   			 
+Request instrument name and description<br>
+Enter in information<br>
+Select "save"<br>
+   						Save the instrument<br>
+   						Present the updated list of owner's instruments to the owner<br>
 
-Exceptions:
+Exceptions:<br>
 
 -----------------------------------------------------------------------------------------------------------------------------
 2. Use Case Name: ViewInstruments
