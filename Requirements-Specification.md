@@ -1,10 +1,15 @@
 <b>US 01.01.01 AddInstrument</b>
 <p>
-*Participating Actors:* Owner<br>
-*Goal:* Owner adds an instrument to their instruments<br>
-*Trigger:* Owner chooses the "add" option<br>
-*Precondition:* Owner has instrument, knows instrument name and description<br>
-*Postcondition:* Instrument is added to owner's instruments and displayed along with their other instruments<br>
+*Participating Actors:* 
+Owner<br>
+*Goal:* 
+Owner adds an instrument to their instruments<br>
+*Trigger:* 
+Owner chooses the "add" option<br>
+*Precondition:* 
+Owner has instrument, knows instrument name and description<br>
+*Postcondition:* 
+Instrument is added to owner's instruments and displayed along with their other instruments<br>
 </p>
 
 
@@ -32,15 +37,20 @@ Exceptions:<br>
 ----------------------------------------------------------------------------------------------------------------
 <b>US 01.02.01 ViewInstruments</b>
 <p>
-*Participating Actors:* Owner
-*Goal:* Owner views a list of their instruments
-*Trigger:* Owner chooses the "My instruments" tab
-*Precondition:* Owner has some instruments already
-*Postcondition:* Owner can see their instruments
+*Participating Actors:* 
+Owner
+*Goal:* 
+Owner views a list of their instruments
+*Trigger:* 
+Owner chooses the "My instruments" tab
+*Precondition:* 
+Owner has some instruments already
+*Postcondition:* 
+Owner can see their instruments
 </p>
 
-Basic Flow:
-    System displays the owner's instruments
+*Basic Flow:*
+System displays the owner's instruments<br>
 
 Essential Use Case:
 ViewInstruments
