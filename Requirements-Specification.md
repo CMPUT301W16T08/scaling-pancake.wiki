@@ -1,10 +1,11 @@
 *US 01.01.01 Use Case Name: AddInstrument*
-<p>Participating Actors: Owner
-Goal: Owner adds an instrument to their instruments
-Trigger: Owner chooses the "add" option
-Precondition: Owner has instrument, knows instrument name and description
-Postcondition: Instrument is added to owner's instruments and displayed
-along with their other instruments<p>
+<ol>
+<li>Participating Actors: Owner
+<li>Goal: Owner adds an instrument to their instruments
+<li>Trigger: Owner chooses the "add" option
+<li>Precondition: Owner has instrument, knows instrument name and description
+<li>Postcondition: Instrument is added to owner's instruments and displayed along with their other instruments
+</ol>
 
 Basic Flow:
     System displays text fields with labels "instrument type" and "description"
