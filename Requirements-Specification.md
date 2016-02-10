@@ -42,11 +42,12 @@ Present the updated list of owner's instruments to the owner<br>
 <i>Basic Flow:</i><br>
 System displays the owner's instruments<br>
 
-Essential Use Case:
-ViewInstruments
-User intentions   				 System Responsibility
-   							 System displays the owner's instruments
-Exceptions:
+<i>Essential Use Case:</i><br>
+ViewInstruments<br>
+User intentions<br>   				 
+System Responsibility<br>   							 
+System displays the owner's instruments<br>
+<p>Exceptions:</P>
 
 
 -------------------------------------------------------------------------------------------------------------------
