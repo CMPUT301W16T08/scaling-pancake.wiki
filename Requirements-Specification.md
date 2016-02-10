@@ -2,8 +2,7 @@
 <p>
 <i>Participating Actors:</i>Owner<br>
 <i>Goal:<i>Owner adds an instrument to their instruments<br>
-*Trigger:* 
-Owner chooses the "add" option<br>
+<i>Trigger:<i>Owner chooses the "add" option<br>
 *Precondition:* 
 Owner has instrument, knows instrument name and description<br>
 *Postcondition:* 
