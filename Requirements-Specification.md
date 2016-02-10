@@ -17,7 +17,7 @@
 <li>System displays updated list of instruments for the user
 </ol>
 
-<i>Essential Use Case:</i>
+<i>Essential Use Case:</i><br>
 AddInstrument<br>
 User intentions<br>
 System Responsibility<br>
@@ -29,23 +29,17 @@ Save the instrument<br>
 Present the updated list of owner's instruments to the owner<br>
 
 Exceptions:<br>
-
 ----------------------------------------------------------------------------------------------------------------
 <b>US 01.02.01 ViewInstruments</b>
 <p>
-*Participating Actors:* 
-Owner
-*Goal:* 
-Owner views a list of their instruments
-*Trigger:* 
-Owner chooses the "My instruments" tab
-*Precondition:* 
-Owner has some instruments already
-*Postcondition:* 
-Owner can see their instruments
+<i>Participating Actors:</i> Owner<br>
+<i>Goal:</i> Owner views a list of their instruments<br>
+<i>Trigger:</i> Owner chooses the "My instruments" tab<br>
+<i>Precondition:</i> Owner has some instruments already<br>
+<i>Postcondition:</i> Owner can see their instruments<br>
 </p>
 
-*Basic Flow:*
+<i>Basic Flow:</i><br>
 System displays the owner's instruments<br>
 
 Essential Use Case:
