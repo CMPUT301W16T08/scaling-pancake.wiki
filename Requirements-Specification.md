@@ -1,9 +1,7 @@
 <b>US 01.01.01 AddInstrument</b>
 <p>
-<i>Participating Actors:</i>
-Owner<br>
-*Goal:* 
-Owner adds an instrument to their instruments<br>
+<i>Participating Actors:</i>Owner<br>
+<i>Goal:<i>Owner adds an instrument to their instruments<br>
 *Trigger:* 
 Owner chooses the "add" option<br>
 *Precondition:* 
