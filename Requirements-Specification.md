@@ -438,7 +438,7 @@ If owner does not confirm, the use case ends.
 <i>Postconditions:</i> on success, a list of items which is borrowed by the user are displayed.
 </p>
 
-<p><i>Basic Flow:</i>
+<p><i>Basic Flow:</i></p>
 <ol>
 <li>Borrower chooses Borrowed option.
 <li>Systems request data from server.
@@ -448,83 +448,81 @@ If owner does not confirm, the use case ends.
 </ol>
 
 <p><i>Exceptions:</i>
-<ol>
-<li>2.0 Borrower does not have connection to the server
-
-  -2.1 System requests item data from local server instead
-  -2.2 System continues to step 3
-
-<li>4.0 Borrower does not have an item in borrowed list
-  -4.1: System notifies user no item is borrowing
-  -4.2: If added, owner continues to step 2
- <li>5.0 Borrower does not have connection to the server
-  -5.1 System requests item data from local server instead
-  -5.2 System continues to step 3
-
+2.0 Borrower does not have connection to the server<br>
+-2.1 System requests item data from local server instead<br>
+-2.2 System continues to step 3<br>
+<br>
+4.0 Borrower does not have an item in borrowed list<br>
+-4.1: System notifies user no item is borrowing<br>
+-4.2: If added, owner continues to step 2<br>
+<br>
+5.0 Borrower does not have connection to the server<br>
+-5.1 System requests item data from local server instead<br>
+-5.2 System continues to step 3
 </p>
 ----------------------------------------------------------------------------------------------------------------------------
- 
+<p>
+<b>US 06.02.01 ListOfOwnedItems</b><br>
 
-US 06.02.01: ListOfOwnedItems
+<i>Primary Actor:</i> Owner<br>
+<i>Goal:</i> As an owner, allow the user to view a list of my things being borrowed, each thing with its description and borrower username.<br>
+<i>Trigger:</i> Owner chooses view being borrowed instruments option<br>
+<i>Precondition:</i> Owner has logged in<br>
+<i>Postcondition:</i> on success, a list of items which is owned by the user and being borrowed by others are displayed<br>
+</p>
 
-Primary Actor: Owner
+<p><i>Basic Flow:</i></p>
+<ol>
+<li>Owner chooses being borrowed option 
+<li>Systems request data from server 
+<li>System directs the owner to the being borrowed instruments page 
+<li>Owner select item to view in detail and borrower's username 
+<li>System request item data from server
+</ol>
 
-Goal: As an owner, allow the user to view a list of my things being borrowed, each thing with its description and borrower username.
+<p><i>Exceptions: </i>
+ 2.0 Owner does not have connection to the server <br>
+-2.1 System requests item data from local server instead <br>
+-2.2 System continues to step 3 <br>
+ 4.0 Owner does not have an item in being borrowed list <br>
+-4.1: System notifies user no item is being borrowed  <br>
+-4.2: If borrowed, owner continues to step 2 <br>
+ 5.0 Owner does not have connection to the server <br>
+-5.1 System requests item data from local server instead<br>
+-5.2 System continues to step 3
+</p>
 
-Trigger: Owner chooses view being borrowed instruments option
+----------------------------------------------------------------------------------------------------------------------------
+<p>
+<b>US 07.01.01 MarkItemReturned</b><br>
 
-Precondition: Owner has logged in
+<i>Primary Actor:</i> owner<br>
+<i>Goal:</i> As an owner, it allow the user the to set a borrowed thing to be available when it is returned.<br>
+<i>Trigger:</i> Owner chooses view being borrowed instruments option and then long click the item and choose yes option<br>
+<i>Precondition:</i> Owner has logged in, at least one item is being borrowed<br>
+<i>Postcondition:</i> on success, a list of items which is owned by the user and being borrowed by the others are displayed and is set to be available for the next borrower.
+</p>
 
-Postcondition: on success, a list of items which is owned by the user and being borrowed by others are displayed
+<p><i>Basic Flow:</i></p>
+<ol>
+<li>Owner chooses being borrowed option
+<li>Systems request data from server
+<li>System directs the owner to the being borrowed instruments page
+<li>Owner select item and long click it to choose the yes option to set the item available
+<li>System request item data from server
+<li>set the borrowed by information to be none
+<li>set the borrowed flag to be false
+</ol>
 
-Basic Flow: 
- 1.Owner chooses being borrowed option 
- 2.Systems request data from server 
- 3.System directs the owner to the being borrowed instruments page 
- 4.Owner select item to view in detail and borrower's username 
- 5.System request item data from server
-
-Exceptions: 
- 2.0 Owner does not have connection to the server 
-   -2.1 System requests item data from local server instead 
-   -2.2 System continues to step 3 
- 4.0 Owner does not have an item in being borrowed list 
-   -4.1: System notifies user no item is being borrowed  
-   -4.2: If borrowed, owner continues to step 2 
- 5.0 Owner does not have connection to the server 
-   -5.1 System requests item data from local server instead
-   -5.2 System continues to step 3
-
-
-US 07.01.01:   MarkItemReturned
-
-Primary Actor: owner
-
-Goal: As an owner, it allow the user the to set a borrowed thing to be available when it is returned.
-
-Trigger: Owner chooses view being borrowed instruments option and then long click the item and choose yes option
-
-Precondition: Ower has logged in, at least one item is being borrowed
-
-Postcondition: on success, a list of items which is owned by the user and being borrowed by the others are displayed and is set to be available for the next borrower.
-
-Basic Flow:
- 1.Owner chooses being borrowed option
- 2.Systems request data from server
- 3.System directs the owner to the being borrowed instruments page
- 4.Owner select item and long click it to choose the yes option to set the item available
- 5.System request item data from server
- 6.set the borrowed by information to be none
- 7.set the borrowed flag to be false
-Exceptions:
-
- 2.0 Owner does not have connection to the server
- -2.1 System requests item data from local server instead
- -2.2 System continues to step 3
- 4.0 Owner does not have a borrowed item in owner list
- -4.1: System notifies user that nothing to be set available
- -4.2: If have some being borrowed item, owner continues to step 2
- 5.0 Owner does not have connection to the server
- -5.1 System requests item data from local server instead
- -5.2 System continues to step 3
+<p><i>Exceptions:</i>
+2.0 Owner does not have connection to the server<br>
+-2.1 System requests item data from local server instead<br>
+-2.2 System continues to step 3<br>
+4.0 Owner does not have a borrowed item in owner list<br>
+-4.1: System notifies user that nothing to be set available<br>
+-4.2: If have some being borrowed item, owner continues to step 2<br>
+5.0 Owner does not have connection to the server<br>
+-5.1 System requests item data from local server instead<br>
+-5.2 System continues to step 3<br>
+</p>
 
