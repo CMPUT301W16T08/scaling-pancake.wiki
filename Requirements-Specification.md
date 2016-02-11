@@ -92,7 +92,7 @@ Display instrument information to the screen<br>
 <i>Extends:</i><br>
 ViewInstruments<br></p>
 
------------------------------------------------------------------------------------------------------------------------
+--------------------------------------------------------------------------------------------------------------------------------
 <p>
 <b>US 01.04.01 EditInstrument</b><br>
 <i>Goal:</i> Edit an instrument<br>
@@ -111,7 +111,6 @@ ViewInstruments<br></p>
 <li>System saves the information
 <li>System displays the updated information about the instrument
 </ol>
-
 
 <p>
 <i>Essential Use Case:</i><br>
