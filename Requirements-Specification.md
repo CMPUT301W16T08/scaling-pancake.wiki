@@ -273,8 +273,8 @@ Test if the system returns the right list<br>
 Test if there is no matching system return false
 </p>
  
-<p><b>***link to test code here and remove this line***</b></p>
-<p><i>
+<p><b>***link to test code here and remove this paragraph***</b><br>
+<i>
   	//test if get right list
   	public SeachForInstrumentsTest(){
               	// SearchForInstruments should return an ArrayList of instruments
@@ -303,31 +303,37 @@ totalList.add(ins5);
   	}
  </i></p>
  ----------------------------------------------------------------------------------------------------------------------------
-10. Use Case Name:
-BidOnInstrument
-Participating Actors:
-Borrower
-Goal:
-Borrower can bid on an instrument after searching
-Tigger:
-        	Borrower clicks on the bid button
-Precondition:
-        	Borrower has selected one instrument that is in the returning list of SearchForInstruments
-Postcondition:
-        	On success, the bid list of the instrument has the new bid in it and the instruments appears in the borrower’s current bids as borrower list
-Basic Flow:
-1. System prompts to ask borrower to input the monetary rate he wants to set (in dollars per hour)
-2. Borrower submits the monetary rate
-3. Borrower clicks on confirm button
-Exception:
-3.  If the instrument status changes to borrowed before confirm,
-1.1  system prompts to borrower that the instrument is not available
-1.2  Borrower clicks on OK button
-1.3  System returns to the result of SearchForInstruments page
-Test:
-1.     Test for successfully bid
-2.     The status changed before bid
+<p>
+<b>US 05.01.01 BidOnInstrument</b><br>
+<i>Participating Actors:</i> Borrower<br>
+<i>Goal:</i> Borrower can bid on an instrument after searching<br>
+<i>Trigger:</i> Borrower clicks on the bid button<br>
+<i>Precondition:</i> Borrower has selected one instrument that is in the returning list of SearchForInstruments<br>
+<i>Postcondition:</i> On success, the bid list of the instrument has the new bid in it and the instruments appears in the borrower’s current bids as borrower list
+</p>
+
+<p><i>Basic Flow:</i></p>
+<ol>
+<li>System prompts to ask borrower to input the monetary rate he wants to set (in dollars per hour)
+<li>Borrower submits the monetary rate
+<li>Borrower clicks on confirm button
+</ol>
+
+<p>
+<i>Exception:</i>
+If the instrument status changes to borrowed before confirm,<br>
+system prompts to borrower that the instrument is not available<br>
+Borrower clicks on OK button<br>
+System returns to the result of SearchForInstruments page
+</p>
+
+<p><i>Test:</i>
+Test for successfully bid<br>
+The status changed before bid
+</p>
  
+<p><b>***link to test code here and remove this paragraph***</b><br>
+<i>
 public BidOnInstrumentTest(){
   	// BidOnInstrument should return true if the bid is successful
  
@@ -342,34 +348,37 @@ Instrument ins3 = new Instrument(“owner3”, “guitar,3”);
   	assertTrue(BidOnInstrument(“borrower1”,ins2,11));
   	assertFalse(BidOnInstrument(“borrower1”,ins3,11.5));
 }
- 
+</i></p>
  
  
  ----------------------------------------------------------------------------------------------------------------------------
+<p>
+<b>US 05.02.01 ViewCurrentBidsAsBorrower</b><br>
+<i>Participating Actors:</i> Borrower<br>
+<i>Goal:</i> Borrower views the list of instruments he has bided on that are still pending with their description, owner username and my bid<br>
+<i>Trigger:</i> Borrower choose view my bids as borrower option<br>
+<i>Precondition:</i> Borrower has logged in<br>
+<i>Postcondition:</i> On success, a list of instruments bided by borrower will be shown.<br>
+</p>
+
+<p><i>Basic Flow:</i></p>
+<ol>
+<li>Borrower click view current bid as borrower option
+<li>System shows a list of bided instruments with their description, owner’s username and my bid. 
+</ol>
+
+<p><i>Exception:</i>
+If borrower has not bided on any instrument<br>
+System display empty list view<br>
+</p>
  
- 
-11. Use Case Name:
-ViewCurrentBidsAsBorrower
-Participating Actors:
-Borrower
-Goal:
-        	Borrower views the list of instruments he has bided on that are still pending with their description, owner username and my bid
-Tigger:
-        	Borrower choose view my bids as borrower option
-Precondition:
-        	Borrower has logged in
-Postcondition:
-        	On success, a list of instruments bided by borrower will be shown.
-Basic Flow:
-1.     Borrower click view current bid as borrower option
-2.     System shows a list of bided instruments with their description, owner’s username and my bid. 
-Exception:
-        	2.  If borrower has not bided on any instrument
-        	2.1 System display empty list view
- 
-Test:
-1.     Test for no bids for borrower
-2.     Test to see if returns right list
+<p><i>Test:</i>
+Test for no bids for borrower<br>
+Test to see if returns right list
+</p>
+
+<p><b>***link to test code here and remove this paragraph***</b><br>
+<i>
 public ViewCurrentBidsAsBorrower(){
  	// ViewCurrentBidsAsBorrower should return an ArrayList of Instruments
  
@@ -389,30 +398,36 @@ public ViewCurrentBidsAsBorrower(){
         	assertTrue(result.contains(ins1));
         	assertTrue(result.contains(ins2));
 }
+</i></p>
  
  ----------------------------------------------------------------------------------------------------------------------------
-12. Use Case Name:
-ViewCurrentBidsAsOwner
-Participating Actors:
-Owner
-Goal:
-        	Owner views the list of his instruments that has been bided on
-Tigger:
-        	Owner choose view current bids as owner option
-Precondition:
-        	Owner has logged in
-Postcondition:
-        	On success, a list of owner’s instruments that has bids will be displayed
-Basic Flow:
-1.     Owner click view current bid as owner option
-2.     System shows a list of owner’s instruments that has been bided on, with instruments’ description each bid has borrower’s username and monetary rate
-Exception:
-        	2. If owner has no instruments that are bided
-           	2.1 System display empty list view
+<p>
+<b>US 05.04.01 ViewCurrentBidsAsOwner</b><br>
+<i>Participating Actors:</i> Owner<br>
+<i>Goal:</i> Owner views the list of his instruments that has been bided on<br>
+<i>Trigger:</i> Owner choose view current bids as owner option<br>
+<i>Precondition:</i> Owner has logged in<br>
+<i>Postcondition:</i> On success, a list of owner’s instruments that has bids will be displayed
+</p>
+
+<p><i>Basic Flow:</i></p>
+<ol>
+<li>Owner click view current bid as owner option
+<li>System shows a list of owner’s instruments that has been bided on, with instruments’ description each bid has borrower’s username and monetary rate
+</ol>
+
+<p><i>Exception:</i>
+If owner has no instruments that are bidded<br>
+System display empty list view
+</p>
  
-Test:
-1.     Test for no bids for owner
-2.     Test to see if returns right list
+<p><i>Test:</i>
+Test for no bids for owner<br>
+Test to see if returns right list
+</p>
+
+<p><b>***link to test code here and remove this paragraph***</b><br>
+<i>
 public ViewCurrentBidsAsOwner(){
         	// ViewCurrentBidsAsOwner should return an ArrayList of Instruments
  
@@ -432,6 +447,7 @@ result = ViewCurrentBidsAsOwner(“owner1”);
         	assertTrue(result.contains(ins1));
         	assertTrue(result.contains(ins2));
 }
+</i></p>
 ----------------------------------------------------------------------------------------------------------------------------
 
 Use Case Name: ViewBidsOnInstrument
