@@ -274,9 +274,6 @@ Test if the system returns the right list<br>
 Test if there is no matching system return false
 </p>
  
-<p><b>***link to test code here and remove this paragraph***</b><br>
-<i>
-</i></p>
 ----------------------------------------------------------------------------------------------------------------------------
 <p>
 <b>US 05.01.01 BidOnInstrument</b><br>
@@ -311,9 +308,6 @@ Test for successfully bid<br>
 The status changed before bid
 </p>
  
-<p><b>***link to test code here and remove this paragraph***</b><br>
-<i>
-</i></p>
  
  
 ----------------------------------------------------------------------------------------------------------------------------
@@ -342,9 +336,6 @@ Test for no bids for borrower<br>
 Test to see if returns right list
 </p>
 
-<p><b>***link to test code here and remove this paragraph***</b><br>
-<i>
-</i></p>
  
 ----------------------------------------------------------------------------------------------------------------------------
 <p>
@@ -372,9 +363,6 @@ Test for no bids for owner<br>
 Test to see if returns right list
 </p>
 
-<p><b>***link to test code here and remove this paragraph***</b><br>
-<i>
-</i></p>
 ----------------------------------------------------------------------------------------------------------------------------
 <p>
 <b>US 05.05.01 ViewBidsOnInstrument</b><br>
