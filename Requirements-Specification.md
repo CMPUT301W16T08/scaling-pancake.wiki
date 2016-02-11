@@ -176,14 +176,14 @@ Attempt to delete an instrument that does not exist.<br>
 <li>After entering this data, the user selects save.
 </ol>
 
-<p><i>Exceptions:</i>
+<p><i>Exceptions:</i><br>
 The user exists already (username taken)<br>
 -display an error message and wait for new input<br>
 Save is clicked when the required fields are empty<br>
 -prompt for input
 </p>
 
-<p><i>Test Descriptions:</i>
+<p><i>Test Descriptions:</i><br>
 Attempt to create a new user with an existing username.<br>
 -Confirm that user was not added.<br>
 Attempt to create a new user with a username that is not taken.<br>
@@ -206,14 +206,14 @@ Attempt to create a new user with a username that is not taken.<br>
 <li>The save or cancel button is selected
 </ol>
 
-<p><i>Exceptions:</i>
+<p><i>Exceptions:</i><br>
 The new username is one that is taken already<br>
 -display an error message and wait for new input<br>
 The fields have been emptied and save is selected<br>
 -prompt for input
 </p>
 
-<p><i>Test Descriptions:</i>
+<p><i>Test Descriptions:</i><br>
 Attempt to modify an existing user and save.<br>
 -Confirm that user has been modified in user list<br>
 Attempt to modify an existing user and cancel.<br>
@@ -236,11 +236,11 @@ Attempt to modify an existing user and cancel.<br>
 </ol>
 
 <p>
-<i>Exceptions:</i>
+<i>Exceptions:</i><br>
 -Only exceptions are low-level (view visibility, button functionality, etc.)
 </p>
 
-<p><i>Test Descriptions:</i>
+<p><i>Test Descriptions:</i><br>
 Test view intent and visibility of fields
 </p>
 
@@ -292,18 +292,18 @@ Test if there is no matching system return false
 </ol>
 
 <p>
-<i>Exception:</i>
+<i>Exception:</i><br>
 If the instrument status changes to borrowed before confirm,<br>
 system prompts to borrower that the instrument is not available<br>
 Borrower clicks on OK button<br>
 System returns to the result of SearchForInstruments page
 </p>
 
-<p><i>Extends:</i>
+<p><i>Extends:</i><br>
 SearchForInstruments<br>
 </p>
 
-<p><i>Test:</i>
+<p><i>Test:</i><br>
 Test for successfully bid<br>
 The status changed before bid
 </p>
@@ -326,12 +326,12 @@ The status changed before bid
 <li>System shows a list of bided instruments with their description, owner’s username and my bid. 
 </ol>
 
-<p><i>Exception:</i>
+<p><i>Exception:</i><br>
 If borrower has not bided on any instrument<br>
 System display empty list view<br>
 </p>
  
-<p><i>Test:</i>
+<p><i>Test:</i><br>
 Test for no bids for borrower<br>
 Test to see if returns right list
 </p>
@@ -353,12 +353,12 @@ Test to see if returns right list
 <li>System shows a list of owner’s instruments that has been bided on, with instruments’ description each bid has borrower’s username and monetary rate
 </ol>
 
-<p><i>Exception:</i>
+<p><i>Exception:</i><br>
 If owner has no instruments that are bidded<br>
 System display empty list view
 </p>
  
-<p><i>Test:</i>
+<p><i>Test:</i><br>
 Test for no bids for owner<br>
 Test to see if returns right list
 </p>
@@ -378,7 +378,7 @@ Test to see if returns right list
 <li>System displays the current bids.
 </ol>
 
-<p><i>Exceptions:</i>
+<p><i>Exceptions:</i><br>
 There are no current bids.<br>
 -System displays No Current Bids message to owner.
 </p>
@@ -401,7 +401,7 @@ There are no current bids.<br>
 <li>System displays Success! message to owner.
 </ol>
 
-<p><i>Exceptions:</i>
+<p><i>Exceptions:</i><br>
 If owner does not confirm, the use case ends.
 </p>
 
@@ -423,7 +423,7 @@ If owner does not confirm, the use case ends.
 <li>System displays Success! message to owner.
 </ol>
 
-<p><i>Exceptions:</i>
+<p><i>Exceptions:</i><br>
 If owner does not confirm, the use case ends.
 </p>
 
@@ -447,7 +447,7 @@ If owner does not confirm, the use case ends.
 <li>System request item data from server.
 </ol>
 
-<p><i>Exceptions:</i>
+<p><i>Exceptions:</i><br>
 2.0 Borrower does not have connection to the server<br>
 -2.1 System requests item data from local server instead<br>
 -2.2 System continues to step 3<br>
@@ -480,7 +480,7 @@ If owner does not confirm, the use case ends.
 <li>System request item data from server
 </ol>
 
-<p><i>Exceptions: </i>
+<p><i>Exceptions: </i><br>
  2.0 Owner does not have connection to the server <br>
 -2.1 System requests item data from local server instead <br>
 -2.2 System continues to step 3 <br>
@@ -514,7 +514,7 @@ If owner does not confirm, the use case ends.
 <li>set the borrowed flag to be false
 </ol>
 
-<p><i>Exceptions:</i>
+<p><i>Exceptions:</i><br>
 2.0 Owner does not have connection to the server<br>
 -2.1 System requests item data from local server instead<br>
 -2.2 System continues to step 3<br>
