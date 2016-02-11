@@ -1,3 +1,5 @@
+<h2>Use Cases</h2>
+
 <p><b>US 01.01.01 AddInstrument</b><br>
 <i>Participating Actors:</i> Owner<br>
 <i>Goal:</i> Owner adds an instrument to their instruments<br>
@@ -510,4 +512,3 @@ If owner does not confirm, the use case ends.
 <p><i>Exceptions:</i>
 If owner does not confirm, the use case ends.
 </p>
-
