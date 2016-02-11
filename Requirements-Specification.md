@@ -450,10 +450,11 @@ If owner does not confirm, the use case ends.
 <p><i>Exceptions:</i>
 <ol>
 <li>2.0 Borrower does not have connection to the server
-<ol>
- <li> -2.1 System requests item data from local server instead
- <li> -2.2 System continues to step 3
- <li>4.0 Borrower does not have an item in borrowed list
+
+  -2.1 System requests item data from local server instead
+  -2.2 System continues to step 3
+
+<li>4.0 Borrower does not have an item in borrowed list
   -4.1: System notifies user no item is borrowing
   -4.2: If added, owner continues to step 2
  <li>5.0 Borrower does not have connection to the server
