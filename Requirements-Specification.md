@@ -449,40 +449,66 @@ result = ViewCurrentBidsAsOwner(“owner1”);
 }
 </i></p>
 ----------------------------------------------------------------------------------------------------------------------------
+<p>
+<b>US 05.05.01 ViewBidsOnInstrument</b><br>
+<i>Participating Actors:</i> Owner<br>
+<i>Goal:</i> Owner views the current bids on a instrument<br>
+<i>Trigger:</i> Owner chooses the View Bids option on an instrument in his inventory.<br>
+<i>Preconditions:</i> Owner is logged in.<br>
+<i>Postconditions:</i> On success, the current bids on the instrument are displayed.
+</p>
 
-Use Case Name: ViewBidsOnInstrument
-Participating Actors: Owner
-Goal: Owner views the current bids on a instrument
-Trigger: Owner chooses the View Bids option on an instrument in his inventory.
-Preconditions: Owner is logged in.
-Postconditions: On success, the current bids on the instrument are displayed.
-Basic Flow: 1. System displays the current bids.
-Exceptions: 1. There are no current bids.
-1.1 System displays No Current Bids message to owner.
+<p><i>Basic Flow:</i></p>
+<ol>
+<li>System displays the current bids.
+</ol>
 
-Use Case Name: AcceptBidOnInstrument
-Participating Actors: Owner
-Goal: Owner accepts a bid on an instrument
-Trigger: Owner chooses the Accept Bid option on a bid.
-Preconditions: Owner is logged in.
-Postconditions: On success, the owner accepts a bid, the status of the instrument is set to   borrowed and all other bids on the instrument are declined.
-Basic Flow: 1. System prompts the owner for confirmation.
-2. Owner confirms.
-3. System provides borrower with Bid Accepted! message.
-4. System displays Success! message to owner.
-Exceptions:  2. If owner does not confirm.
- 2.1. The use case ends.
+<p><i>Exceptions:</i>
+There are no current bids.<br>
+-System displays No Current Bids message to owner.
+</p>
 
-Use Case Name: DeclineBidOnInstrument
-Participating Actors: Owner
-Goal: Owner declines a bid on an instrument
-Trigger: Owner chooses the Decline Bid option on a bid.
-Preconditions: Owner is logged in.
-Postconditions: On success, the bid is declined.
-Basic Flow: 1. System prompts the owner for confirmation.
-2. Owner confirms.
-3. System provides borrower with Bid Declined! message.
-4. System displays Success! message to owner.
-Exceptions: 2. If owner does not confirm.
-2.1. The use case ends.
+----------------------------------------------------------------------------------------------------------------------------
+<p>
+<b>US 05.06.01 AcceptBidOnInstrument</b><br>
+<i>Participating Actors:</i> Owner<br>
+<i>Goal:</i> Owner accepts a bid on an instrument<br>
+<i>Trigger:</i> Owner chooses the Accept Bid option on a bid.<br>
+<i>Preconditions:</i> Owner is logged in.<br>
+<i>Postconditions:</i> On success, the owner accepts a bid, the status of the instrument is set to borrowed and all other bids on the instrument are declined.
+</p>
+
+<p><i>Basic Flow:</i></p>
+<ol>
+<li>System prompts the owner for confirmation.
+<li>Owner confirms.
+<li>System provides borrower with Bid Accepted! message.
+<li>System displays Success! message to owner.
+</ol>
+
+<p><i>Exceptions:</i>
+If owner does not confirm, the use case ends.
+</p>
+
+----------------------------------------------------------------------------------------------------------------------------
+<p>
+<b>US 05.07.01 DeclineBidOnInstrument</b><br>
+<i>Participating Actors:</i> Owner<br>
+<i>Goal:</i> Owner declines a bid on an instrument<br>
+<i>Trigger:</i> Owner chooses the Decline Bid option on a bid.<br>
+<i>Preconditions:</i> Owner is logged in.<br>
+<i>Postconditions:</i> On success, the bid is declined.
+</p>
+
+<p><i>Basic Flow:</i>
+<ol>
+<li>System prompts the owner for confirmation.
+<li>Owner confirms.
+<li>System provides borrower with Bid Declined! message.
+<li>System displays Success! message to owner.
+</ol>
+
+<p><i>Exceptions:</i>
+If owner does not confirm, the use case ends.
+</p>
 
