@@ -276,33 +276,7 @@ Test if there is no matching system return false
  
 <p><b>***link to test code here and remove this paragraph***</b><br>
 <i>
-  	//test if get right list
-  	public SeachForInstrumentsTest(){
-              	// SearchForInstruments should return an ArrayList of instruments
-              	ArrayList<instrument> totalList;
-              	ArrayList<instrument> result;
-              	Instrument ins1 = new Instrument(“owner1”,“guitar,red,1999”);
-              	Instrument ins2 = new Instrument(“owner2”, “guitar,red,2000”);
-              	Instrument ins3 = new Instrument(“owner3”, “guitar,blue,2001”);
-Instrument ins4 = new Instrument(“owner4”, “guitar,red,2002”);
-Instrument ins5 = new Instrument(“owner5”, “guitar,yellow,2003”);
-              	
-              	totalList.add(ins1);
-totalList.add(ins2);
-totalList.add(ins3);
-totalList.add(ins4);
-totalList.add(ins5);
-              	
-              	result = SearchForInstruments(totalList,”guitar, red”);
-              	assertEquals(result.size(),3);
-              	assertTrue(result.contains(ins1));
-              	assertTrue(result.contains(ins2));
-              	assertTrue(result.contains(ins4));
- 
-              	result = SearchForInstruments(totalList,”piano”);
-              	assertEquals(result.size(),0);
-  	}
- </i></p>
+</i></p>
 ----------------------------------------------------------------------------------------------------------------------------
 <p>
 <b>US 05.01.01 BidOnInstrument</b><br>
@@ -328,6 +302,10 @@ Borrower clicks on OK button<br>
 System returns to the result of SearchForInstruments page
 </p>
 
+<p><i>Extends:</i>
+SearchForInstruments<br>
+</p>
+
 <p><i>Test:</i>
 Test for successfully bid<br>
 The status changed before bid
@@ -335,20 +313,6 @@ The status changed before bid
  
 <p><b>***link to test code here and remove this paragraph***</b><br>
 <i>
-public BidOnInstrumentTest(){
-  	// BidOnInstrument should return true if the bid is successful
- 
-  	Instrument ins1 = new Instrument(“owner1”, “guitar,1”);
-  	Instrument ins2 = new Instrument(“owner2”, “guitar,2”);
-Instrument ins3 = new Instrument(“owner3”, “guitar,3”);
- 
-  	ins1.setStatus(“available”);
-  	ins2.setStatus(“bidded”);
-  	ins3.setStatus(“borrowed”);
-  	assertTrue(BidOnInstrument(“borrower1”,ins1, 10.5));
-  	assertTrue(BidOnInstrument(“borrower1”,ins2,11));
-  	assertFalse(BidOnInstrument(“borrower1”,ins3,11.5));
-}
 </i></p>
  
  
@@ -380,25 +344,6 @@ Test to see if returns right list
 
 <p><b>***link to test code here and remove this paragraph***</b><br>
 <i>
-public ViewCurrentBidsAsBorrower(){
- 	// ViewCurrentBidsAsBorrower should return an ArrayList of Instruments
- 
-        	ArrayList<Instrument> result;
-  	Instrument ins1 = new Instrument(“owner1”, “guitar,1”);
-  	Instrument ins2 = new Instrument(“owner2”, “guitar,2”);
-  	ins1.setStatus(“bidded”);
-  	ins2.setStatus(“bidded”);
- 
-  	result = ViewCurrentBidsAsBorrower(“borrower1”);
-  	assertEquals(result.size(),0);
- 
-  	BidOnInstrument(“borrower1”,ins1,10);
-  	BidOnInstrument(“borrower2”,ins2,10.5);
-        	result = ViewCurrentBidsAsBorrower(“borrower1”);
-        	assertEquals(result.size(),2);
-        	assertTrue(result.contains(ins1));
-        	assertTrue(result.contains(ins2));
-}
 </i></p>
  
 ----------------------------------------------------------------------------------------------------------------------------
@@ -429,25 +374,6 @@ Test to see if returns right list
 
 <p><b>***link to test code here and remove this paragraph***</b><br>
 <i>
-public ViewCurrentBidsAsOwner(){
-        	// ViewCurrentBidsAsOwner should return an ArrayList of Instruments
- 
-        	ArrayList<Instrument> result;
-  	Instrument ins1 = new Instrument(“owner1”, “guitar,1”);
-  	Instrument ins2 = new Instrument(“owner1”, “guitar,2”);
- 
- 
-result = ViewCurrentBidsAsOwner(“owner1”);
-  	assertEquals(result.size(),0);
- 
-  	ins1.setStatus(“bidded”);
-  	ins2.setStatus(“bidded”);
- 
-  	result = ViewCurrentBidsAsOwner(“owner1”);
-        	assertEquals(result.size(),2);
-        	assertTrue(result.contains(ins1));
-        	assertTrue(result.contains(ins2));
-}
 </i></p>
 ----------------------------------------------------------------------------------------------------------------------------
 <p>
