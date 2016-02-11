@@ -429,7 +429,7 @@ If owner does not confirm, the use case ends.
 
 ----------------------------------------------------------------------------------------------------------------------------
 <p>
-<b>US 06.01.01 ListOfBorrowedItems/b><br>
+<b>US 06.01.01 ListOfBorrowedItems</b><br>
 <i>Participating Actors:</i> Borrower<br>
 <i>Goal:</i> As a borrower, allow the user to view a list of things the user is borrowing, each thing with its description and owner username
 <br>
@@ -448,13 +448,14 @@ If owner does not confirm, the use case ends.
 </ol>
 
 <p><i>Exceptions:</i>
-2.0 Borrower does not have connection to the server
+<ol>
+<li>2.0 Borrower does not have connection to the server
   -2.1 System requests item data from local server instead
   -2.2 System continues to step 3
- 4.0 Borrower does not have an item in borrowed list
+ <li>4.0 Borrower does not have an item in borrowed list
   -4.1: System notifies user no item is borrowing
   -4.2: If added, owner continues to step 2
- 5.0 Borrower does not have connection to the server
+ <li>5.0 Borrower does not have connection to the server
   -5.1 System requests item data from local server instead
   -5.2 System continues to step 3
 
