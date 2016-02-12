@@ -20,20 +20,8 @@
 <li>System displays updated list of instruments for the user
 </ol>
 
-<p>
-<i>Essential Use Case:</i><br>
-AddInstrument<br>
-User intentions<br>
-System Responsibility<br>
-Select "add" option<br>   			 
-Request instrument name and description<br>
-Enter in information<br>
-Select "save"<br>
-Save the instrument<br>
-Present the updated list of owner's instruments to the owner<br>
-</p>
-
 <p><i>Exceptions:</i></p>
+
 ----------------------------------------------------------------------------------------------------------------
 <p>
 <b>US 01.02.01 ViewInstruments</b><br>
@@ -50,14 +38,6 @@ Present the updated list of owner's instruments to the owner<br>
 <ol>
 <li>System displays the owner's instruments
 </ol>
-
-<p>
-<i>Essential Use Case:</i><br>
-ViewInstruments<br>
-User intentions<br>   				 
-System Responsibility<br>   							 
-System displays the owner's instruments<br>
-</p>
 
 <p><i>Exceptions:</i></p>
 
@@ -79,16 +59,6 @@ System displays the owner's instruments<br>
 <li>User selects a specific instrument
 <li>System presents information about that instrument on a new screen
 </ol>
-
-
-<p>
-<i>Essential Use Case:</i><br>
-ViewInstrument<br>
-User intentions<br>
-System Responsibility<br>
-Select a specific intrument<br>
-Display instrument information to the screen<br>
-</p>
 
 <p><i>Exceptions:</i><br>
 <i>Extends:</i><br>
@@ -113,20 +83,6 @@ ViewInstruments<br></p>
 <li>System saves the information
 <li>System displays the updated information about the instrument
 </ol>
-
-<p>
-<i>Essential Use Case:</i><br>
-EditInstrument<br>
-User intentions<br>
-System Responsibility<br>
-User selects a specific instrument<br>
-System displays the instrument information<br>
-User selects the part they want to edit<br>
-User types in the new information<br>
-User selects save<br>
-System saves the information<br>
-System displays the updated information about the instrument<br>
-</p>
 
 <p><i>Exceptions:</i></p>
 <p><i>Extends:</i><br>
