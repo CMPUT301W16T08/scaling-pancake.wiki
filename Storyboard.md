@@ -1,0 +1,1 @@
+![](https://github.com/CMPUT301W16T08/scaling-pancake/blob/master/docs/Storyboard/storyboard.png)
