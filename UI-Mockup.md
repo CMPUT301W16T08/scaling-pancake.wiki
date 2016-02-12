@@ -1,0 +1,1 @@
+![](https://github.com/CMPUT301W16T08/scaling-pancake/blob/master/docs/UI%20Mockup/UI_Mockup.png)
