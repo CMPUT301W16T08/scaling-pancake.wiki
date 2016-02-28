@@ -5,17 +5,17 @@ PART FOUR:
 
 Week 1 (Feb.23-Feb.29):
 ------------------------------
-US 01.01.01
+US 01.01.01: AddInstrument as owner
 
-US 01.02.01
+US 01.02.01: ViewInstruments as owner
 
-US 01.03.01
+US 01.03.01: ViewInstrument as owner
 
-US 02.01.01
+US 02.01.01: Instrument has status
 
-US 03.01.01
+US 03.01.01: CreateUserProfile
 
-US 03.02.01
+US 03.02.01: EditUserProfile
 
 
 Week 2 (Feb.30-Mar.7): 
