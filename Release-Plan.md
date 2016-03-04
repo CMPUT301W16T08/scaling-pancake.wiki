@@ -21,7 +21,9 @@ US 03.02.01: EditUserProfile
 Week 2 (Feb.30-Mar.7): 
 ------------------------------
 US 01.04.01: edit an instrument as owner
+
 US 01.05.01: delete an instrument as owner
+
 US 03.03.01: retrieve other user's profile		
 
 US 07.01.01: set returned instrument as available
