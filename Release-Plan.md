@@ -31,11 +31,13 @@ US 07.01.01: set returned instrument as available
 
 Week 3 (Mar.8-Mar.14): 
 ------------------------------
-US 05.01.01		
-US 05.02.01		 
-US 05.04.01		
+US 05.01.01: bid on available instrument
 
-US 05.06.01
+US 05.02.01: view list of instruments I have bidded on
+
+US 05.04.01: view a list of my things with bids
+
+US 05.06.01: accept a bid
 
 ------------------------------
 PART FIVE: 
