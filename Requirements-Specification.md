@@ -335,8 +335,7 @@ Test to see if returns right list
 </ol>
 
 <p><i>Exceptions:</i><br>
-There are no current bids.<br>
--System displays No Current Bids message to owner.
+There are no current bids
 </p>
 
 ----------------------------------------------------------------------------------------------------------------------------
