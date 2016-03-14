@@ -404,17 +404,7 @@ If owner does not confirm, the use case ends.
 </ol>
 
 <p><i>Exceptions:</i><br>
-2.0 Borrower does not have connection to the server<br>
--2.1 System requests item data from local server instead<br>
--2.2 System continues to step 3<br>
-<br>
-4.0 Borrower does not have an item in borrowed list<br>
--4.1: System notifies user no item is borrowing<br>
--4.2: If added, owner continues to step 2<br>
-<br>
-5.0 Borrower does not have connection to the server<br>
--5.1 System requests item data from local server instead<br>
--5.2 System continues to step 3
+Borrower does not have connection to the server<br>
 </p>
 ----------------------------------------------------------------------------------------------------------------------------
 <p>
@@ -437,15 +427,7 @@ If owner does not confirm, the use case ends.
 </ol>
 
 <p><i>Exceptions: </i><br>
- 2.0 Owner does not have connection to the server <br>
--2.1 System requests item data from local server instead <br>
--2.2 System continues to step 3 <br>
- 4.0 Owner does not have an item in being borrowed list <br>
--4.1: System notifies user no item is being borrowed  <br>
--4.2: If borrowed, owner continues to step 2 <br>
- 5.0 Owner does not have connection to the server <br>
--5.1 System requests item data from local server instead<br>
--5.2 System continues to step 3
+Owner does not have connection to the server <br>
 </p>
 
 ----------------------------------------------------------------------------------------------------------------------------
@@ -471,14 +453,6 @@ If owner does not confirm, the use case ends.
 </ol>
 
 <p><i>Exceptions:</i><br>
-2.0 Owner does not have connection to the server<br>
--2.1 System requests item data from local server instead<br>
--2.2 System continues to step 3<br>
-4.0 Owner does not have a borrowed item in owner list<br>
--4.1: System notifies user that nothing to be set available<br>
--4.2: If have some being borrowed item, owner continues to step 2<br>
-5.0 Owner does not have connection to the server<br>
--5.1 System requests item data from local server instead<br>
--5.2 System continues to step 3<br>
+Owner does not have connection to the server<br>
 </p>
 
