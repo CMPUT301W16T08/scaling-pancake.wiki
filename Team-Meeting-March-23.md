@@ -3,9 +3,9 @@ Attendance: Tristan, Will, David, Aaron
 Team Meeting: Lab 11
 
 Release plan
-Sections 5 (bidding) (dan working on)
-6 (borrowing)
-8 - offline behaviour
+-Sections 5 (bidding) (Dan working on)
+-Section 6 (borrowing)
+-Section 8 - offline behaviour
 
 -Offline behaviour. Think about that. 
 
