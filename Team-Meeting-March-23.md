@@ -3,13 +3,13 @@ Attendance: Tristan, Will, David, Aaron
 Team Meeting: Lab 11
 
 Release plan
--Sections 5 (bidding) (Dan working on)
--Section 6 (borrowing)
--Section 8 - offline behaviour
+- Sections 5 (bidding) (Dan working on)
+- Section 6 (borrowing)
+- Section 8 - offline behaviour
 
--Offline behaviour. Think about that. 
+- Offline behaviour. Think about that. 
 
--Start the app while offline (perhaps more difficult)
+- Start the app while offline (perhaps more difficult)
 
 Borrowing/Returning: when should things be returned (set a time limit?)
 
@@ -35,7 +35,7 @@ To do (specific):
 
 Specific use case tests (time permitted)
 
--Push new UI to git as soon as XML is created for Aaron
+- Push new UI to git as soon as XML is created for Aaron
 
 For next week:
 Will - look at location, offline behaviou
@@ -46,9 +46,9 @@ Aaron - UI testing;
 TA says: do not need giant user story test; just have small tests for each 
 functionality
 
--Perhaps: add delete user (from elasticSearch, etc. etc. etc)
+- Perhaps: add delete user (from elasticSearch, etc. etc. etc)
 	- Not necessary to do
 
--Look at deleting instrument - what happens if someone is borrowing it
+- Look at deleting instrument - what happens if someone is borrowing it
 
 Make sure you update documentation for extra requirement
