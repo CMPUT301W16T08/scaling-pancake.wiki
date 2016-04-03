@@ -70,7 +70,7 @@ US 05.03.01
 As an owner, I want to be notified of a bid.
 
 ** NEW REQUIREMENTS**
----------------------------------
+
 
 **Photographs**
 
