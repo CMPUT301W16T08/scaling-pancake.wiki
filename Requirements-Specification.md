@@ -304,8 +304,8 @@ Test to see if returns right list
 
 <p><i>Basic Flow:</i></p>
 <ol>
-<li>Owner clicks the view notifications button
-<li>System displays the bid notifications
+<li>Owner clicks the New Bid button
+<li>System displays the new Bids
 </ol>
  
 ----------------------------------------------------------------------------------------------------------------------------
