@@ -45,21 +45,26 @@ PART FIVE:
 Week 4 (Mar.15-Mar.21): 
 ------------------------------     
 **Bidding**
+
 US 05.07.01
 As an owner, I want to decline a bid on one of my things.  
 
 **Borrowing**
+
 US 06.01.01
 As a borrower, I want to view a list of things I am borrowing, each thing with its description and owner username.
+
 US 06.02.01
 As an owner, I want to view a list of my things being borrowed, each thing with its description and borrower username.		
 
 Week 5-6 (Mar.22-Apr.4):
 ------------------------------
 **Offline Behavior**
+
 US 08.01.01
 As an owner, I want to define new things while offline, and push the additions once I get connectivity.
 		
 **Bidding**
+
 US 05.03.01
 As an owner, I want to be notified of a bid.	
