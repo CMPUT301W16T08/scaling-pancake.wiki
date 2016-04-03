@@ -455,3 +455,50 @@ Owner does not have connection to the server <br>
 Owner does not have connection to the server<br>
 </p>
 
+----------------------------------------------------------------------------------------------------------------------------
+<p>
+<b>US 08.01.01 Add new instrument while offline</b><br>
+
+<i>Primary Actor:</i> owner<br>
+<i>Goal:</i> As an owner I want to add a new instrument while offline and have it update when connection becomes available<br>
+<i>Trigger:</i> Owner clicks add instrument to add a new instrument<br>
+<i>Precondition:</i> Owner has logged in, has the info for the instrument entered and is offline<br>
+<i>Postcondition:</i> On success, when the user regains connection the instrument is added
+</p>
+
+<p><i>Basic Flow:</i></p>
+<ol>
+<li>Owner clicks Add Instrument button
+<li>System saves the instrument data locally
+<li>System directs the user back to the menu page
+<li>When internet connection is restored the instrument is added
+</ol>
+
+----------------------------------------------------------------------------------------------------------------------------
+<p>
+<b>US 09.01.01 Attach photo to instrument</b><br>
+
+<i>Primary Actor:</i> owner<br>
+<i>Goal:</i> As an owner I want the option to add a photo to an instrument<br>
+<i>Trigger:</i> User clicks add photo to instrument<br>
+<i>Precondition:</i> Owner has logged in<br>
+<i>Postcondition:</i> On success, the photo is added to the instrument.
+</p>
+
+<p><i>Basic Flow:</i></p>
+<ol>
+<li>Owner clicks Add Photo button
+<li>System displays dialog to choose between gallery and camera
+<li>Owner clicks Camera button
+<li>System displays the camera
+<li>Owner takes a photo
+<li>System adds the photo to the instrument
+<li>System returns to the Add Photo View
+</ol>
+
+<p><i>Alternate Flow:</i><br>
+3.1 Owner clicks Gallery button instead of Camera button<br>
+3.2 System displays the Gallery<br>
+3.3 Owner chooses a photo<br>
+3.4 Use case restarts at 6
+</p>
