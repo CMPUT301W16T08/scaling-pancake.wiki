@@ -59,15 +59,9 @@ As an owner, I want to view a list of my things being borrowed, each thing with 
 
 Week 5-6 (Mar.22-Apr.4):
 ------------------------------
-**Offline Behavior**
+**Offline Behavior:** US 08.01.01: As an owner, I want to define new things while offline, and push the additions once I get connectivity.
+**Bidding:** US 05.03.01: As an owner, I want to be notified of a bid.
 
-US 08.01.01
-As an owner, I want to define new things while offline, and push the additions once I get connectivity.
-		
-**Bidding**
-
-US 05.03.01
-As an owner, I want to be notified of a bid.
 
 _**NEW REQUIREMENTS**_
 ***
