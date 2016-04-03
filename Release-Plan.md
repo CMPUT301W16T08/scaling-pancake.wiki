@@ -69,7 +69,9 @@ As an owner, I want to define new things while offline, and push the additions o
 US 05.03.01
 As an owner, I want to be notified of a bid.
 
-** NEW REQUIREMENTS**
+_**NEW REQUIREMENTS**_
+***
+
 
 
 **Photographs**
