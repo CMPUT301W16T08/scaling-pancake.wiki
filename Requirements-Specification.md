@@ -457,7 +457,7 @@ Owner does not have connection to the server<br>
 
 ----------------------------------------------------------------------------------------------------------------------------
 <p>
-<b>US 08.01.01 Add new instrument while offline</b><br>
+<b>US 08.01.01 AddInstrumentOffline</b><br>
 
 <i>Primary Actor:</i> owner<br>
 <i>Goal:</i> As an owner I want to add a new instrument while offline and have it update when connection becomes available<br>
@@ -476,12 +476,12 @@ Owner does not have connection to the server<br>
 
 ----------------------------------------------------------------------------------------------------------------------------
 <p>
-<b>US 09.01.01 Attach photo to instrument</b><br>
+<b>US 09.01.01 AddPhotoToInstrument</b><br>
 
 <i>Primary Actor:</i> owner<br>
 <i>Goal:</i> As an owner I want the option to add a photo to an instrument<br>
 <i>Trigger:</i> User clicks add photo to instrument<br>
-<i>Precondition:</i> Owner has logged in<br>
+<i>Precondition:</i> Owner is logged in and in the add instrument view<br>
 <i>Postcondition:</i> On success, the photo is added to the instrument.
 </p>
 
@@ -501,4 +501,137 @@ Owner does not have connection to the server<br>
 3.2 System displays the Gallery<br>
 3.3 Owner chooses a photo<br>
 3.4 Use case restarts at 6
+</p>
+
+----------------------------------------------------------------------------------------------------------------------------
+<p>
+<b>US 09.02.01 DeletePhotoFromInstrument</b><br>
+
+<i>Primary Actor:</i> owner<br>
+<i>Goal:</i> As an owner, it want to delete a photo from an instrument<br>
+<i>Trigger:</i> Owner chooses the delete photo button<br>
+<i>Precondition:</i> Owner has logged in, and is in the edit instrument view<br>
+<i>Postcondition:</i> On success, the photo is deleted from the instrument
+</p>
+
+<p><i>Basic Flow:</i></p>
+<ol>
+<li>System deletes the photo from the instrument
+<li>Systems returns the user to the edit instrument view
+</ol>
+
+----------------------------------------------------------------------------------------------------------------------------
+<p>
+<b>US 09.03.01 ViewPhoto</b><br>
+
+<i>Primary Actor:</i> User<br>
+<i>Goal:</i> As an owner or borrower i want to be able to view a photo attached to an instrument<br>
+<i>Trigger:</i> User clicks on the photo of an instrument<br>
+<i>Precondition:</i> User has logged in and is viewing an instrument or instrument list<br>
+<i>Postcondition:</i> On success the system displays the photo.
+</p>
+
+<p><i>Basic Flow:</i></p>
+<ol>
+<li>System displays the photo of the instrument
+<li>User clicks the back button
+<li>System returns the user to the instrument/instrument list view
+</ol>
+
+----------------------------------------------------------------------------------------------------------------------------
+<p>
+<b>US 09.04.01 SizeOfPhoto</b><br>
+
+<i>Primary Actor:</i> System<br>
+<i>Goal:</i> As a system admin I want the size of the photos to be less then 65536 bytes<br>
+<i>Trigger:</i> The owner of an instrument attempts to add a photo to an instrument<br>
+<i>Precondition:</i> Owner has logged in<br>
+<i>Postcondition:</i> On success the photo is maximum 65536 bytes in size
+</p>
+
+<p><i>Basic Flow:</i></p>
+<ol>
+<li>System downsizes the image to be 65536 bytes in size at maximum
+<li>System continues with the add photo to instrument use case
+</ol>
+
+----------------------------------------------------------------------------------------------------------------------------
+<p>
+<b>US 10.01.01 AddPickupLocation</b><br>
+
+<i>Primary Actor:</i> owner<br>
+<i>Goal:</i> As an owner, I want to specify a pick up location for an instrument I am borrowing out<br>
+<i>Trigger:</i> Owner clicks the Set Pickup Location button<br>
+<i>Precondition:</i> Owner has logged in, and has accepted the bid on the instrument in question<br>
+<i>Postcondition:</i> On success, the location is added to the instrument
+</p>
+
+<p><i>Basic Flow:</i></p>
+<ol>
+<li>System displays a Google Maps map
+<li>Owner chooses a pickup location
+<li>System adds the location to the instrument
+<li>System returns the owner to the instrument view
+</ol>
+
+----------------------------------------------------------------------------------------------------------------------------
+<p>
+<b>US 10.02.01 ViewPickupLocation</b><br>
+
+<i>Primary Actor:</i> Borrower<br>
+<i>Goal:</i> As a borrower I want to view the location to pick up an instrument I am borrowing<br>
+<i>Trigger:</i> Borrower clicks the view pickup location button<br>
+<i>Precondition:</i> Borrower has logged in and is borrowing the instrument in question<br>
+<i>Postcondition:</i> On success, the system displays the pick up location for the instrument.
+</p>
+
+<p><i>Basic Flow:</i></p>
+<ol>
+<li>System displays a Google Maps map centered on the pick up location
+<li>Borrower clicks the back button
+<li>System returns the user to the instrument view
+</ol>
+
+----------------------------------------------------------------------------------------------------------------------------
+<p>
+<b>US 11.01.01 AddAudioSample</b><br>
+
+<i>Primary Actor:</i> owner<br>
+<i>Goal:</i> As an owner, I want to be able to add an audio sample to an owned instrument<br>
+<i>Trigger:</i> Owner clicks the add audio button<br>
+<i>Precondition:</i> Owner has logged in and is in the add instrument view<br>
+<i>Postcondition:</i> On success, the user records an audio sample and it is added to the instrument
+</p>
+
+<p><i>Basic Flow:</i></p>
+<ol>
+<li>System displays the Record Audio View
+<li>Owner clicks the record button
+<li>System starts the microphone
+<li>System records audio
+<li>Owner clicks the record button
+<li>System stops the microphone
+<li>Owner clicks the add audio button
+<li>System adds the audio sample to the instrument
+<li>System returns the user to the add instrument view
+</ol>
+
+----------------------------------------------------------------------------------------------------------------------------
+<p>
+<b>US 11.02.01 PlayAudioSample</b><br>
+
+<i>Primary Actor:</i> User<br>
+<i>Goal:</i> As a User I want to play the audio sample for an instrument<br>
+<i>Trigger:</i> User clicks the play audio button on in the instrument view<br>
+<i>Precondition:</i> User is logged in and viewing an instrument<br>
+<i>Postcondition:</i> On success, the audio sample is played from the speakers
+</p>
+
+<p><i>Basic Flow:</i></p>
+<ol>
+<li>System plays the audio sample
+</ol>
+
+<p><i>Alternate Flow:</i><br>
+1.1 If no audio sample, the system displays a "No audio sample" toast to the user<br>
 </p>
