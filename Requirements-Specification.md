@@ -292,6 +292,21 @@ Test for no bids for borrower<br>
 Test to see if returns right list
 </p>
 
+----------------------------------------------------------------------------------------------------------------------------
+<p>
+<b>US 05.03.01 BidNotification</b><br>
+<i>Participating Actors:</i> Owner<br>
+<i>Goal:</i> Owner gets a notification when a new bid is placed on an owned instrument<br>
+<i>Trigger:</i> A user places a bid on a instrument owned by the Owner<br>
+<i>Precondition:</i> Owner owns the instrument that is being bid on and it's status is not "borrowed"<br>
+<i>Postcondition:</i> On success, the owner gets a notification<br>
+</p>
+
+<p><i>Basic Flow:</i></p>
+<ol>
+<li>Owner clicks the view notifications button
+<li>System displays the bid notifications
+</ol>
  
 ----------------------------------------------------------------------------------------------------------------------------
 <p>
